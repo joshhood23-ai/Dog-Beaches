@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Florida Keys Dog Beaches | Florida Dog Beaches Guide</title>
+  <meta name="description" content="Dog-friendly beaches in the Florida Keys: Key West (Higgs), Sombrero Beach, Anne's Beach and other pet welcoming spots." />
+  <meta name="keywords" content="Key West dog beach, Higgs Beach dog park, Sombrero Beach Marathon, Annes Beach Islamorada" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.min.css">
+  <style>
+    .directions-btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.5rem 1rem;
+      background: #0077cc;
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.2s ease;
+    }
+    .directions-btn:hover {
+      background: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header container">
+    <div class="site-brand">🐾 Florida Keys</div>
+    <nav class="site-nav"><a href="index.html">Home</a></nav>
+  </header>
+
+  <div id="hero" class="hero" role="img" aria-label="Florida Keys beaches">Florida Keys dog beaches</div>
+
+  <main class="container">
+    <h1>Florida Keys Dog Beaches</h1>
+    <p class="lead">The Keys provide warm, calm waters and a few off-leash or leash-friendly beaches. Local rules change island to island — check the local park pages.</p>
+
+    <div class="ads-block"><p>[Google Ads Placeholder]</p></div>
+
+    <section class="grid" aria-label="Keys beaches">
+      <article class="card">
+        <img class="card-img" alt="Higgs Beach Key West">
+        <div class="card-body">
+          <h3>Higgs Beach Dog Park (Key West)</h3>
+          <p>Sandy off-leash play areas and shallow water perfect for active pups.</p>
+          <a class="directions-btn" href="https://www.google.com/maps/dir/?api=1&destination=Higgs+Beach+Dog+Park+Key+West+FL" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" alt="Sombrero Beach Marathon">
+        <div class="card-body">
+          <h3>Sombrero Beach (Marathon)</h3>
+          <p>Family-friendly beach where leashed dogs are commonly seen wading and playing.</p>
+          <a class="directions-btn" href="https://www.google.com/maps/dir/?api=1&destination=Sombrero+Beach+Marathon+FL" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" alt="Annes Beach Islamorada">
+        <div class="card-body">
+          <h3>Anne's Beach (Islamorada)</h3>
+          <p>Shallow beaches and boardwalks — great for gentle wading with dogs.</p>
+          <a class="directions-btn" href="https://www.google.com/maps/dir/?api=1&destination=Annes+Beach+Islamorada+FL" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" alt="Key Largo beach">
+        <div class="card-body">
+          <h3>Key Largo Beach Parks</h3>
+          <p>Several spots across Key Largo allow leashed dogs to explore the shoreline.</p>
+          <a class="directions-btn" href="https://www.google.com/maps/dir/?api=1&destination=Key+Largo+FL+beach+parks" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        </div>
+      </article>
+    </section>
+
+    <p class="note">Tip: Keys islands can be sunny and hot — carry water and shade for your pet.</p>
+  </main>
+
+  <footer class="site-footer"><div class="container small">© 2025 Florida Dog Beaches Guide</div></footer>
+
+  <script src="/assets/js/randomize.min.js"></script>
+  <script>
+    // Hero images
+    const heroPool = [
+      "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1507149833265-60c372daea22?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=1600&q=80"
+    ];
+
+    // Card images
+    const cardPool = [
+      "https://images.unsplash.com/photo-1498146831523-fbe41acdc5ad?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1601758062620-2c4a5cb7d4d6?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1601979031896-7cc9a7a7f6a0?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1583337130417-3346a1a6a2c4?auto=format&fit=crop&w=800&q=80"
+    ];
+
+    document.addEventListener('DOMContentLoaded', () => {
+      randomizeImages({
+        heroSelector: '#hero',
+        heroPool,
+        cardSelector: '.card-img',
+        cardPool
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>North Florida Dog Beaches | Florida Dog Beaches Guide</title>
+  <meta name="description" content="North Florida dog-friendly beaches: Jacksonville, St. Augustine, Amelia Island, Fort Clinch — tips, rules, and what to expect." />
+  <meta name="keywords" content="Jacksonville dog beach, St Augustine dog beach, Amelia Island dog, Fort Clinch dog" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.min.css">
+  <style>
+    .directions-btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.5rem 1rem;
+      background: #0077cc;
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.2s ease;
+    }
+    .directions-btn:hover {
+      background: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header container">
+    <div class="site-brand">🐾 North Florida</div>
+    <nav class="site-nav"><a href="index.html">Home</a></nav>
+  </header>
+
+  <div id="hero" class="hero" role="img" aria-label="North Florida beach">North Florida dog beaches</div>
+
+  <main class="container">
+    <h1>North Florida Dog Beaches</h1>
+    <p class="lead">North Florida’s Atlantic coast offers long sandy stretches and barrier islands that are great for dog walking and sunrise swims. Local rules differ — always check municipal pages and park signage.</p>
+
+    <div class="ads-block"><p>[Google Ads Placeholder]</p></div>
+
+    <section class="grid" aria-label="North Florida beaches">
+      <article class="card">
+        <img class="card-img" alt="Jacksonville Beach">
+        <div class="card-body">
+          <h3>Jacksonville Beach</h3>
+          <p>Wide sand, space for walking, and nearby parks. Dogs typically allowed during specific hours — check local signs.</p>
+          <a class="directions-btn" href="https://www.google.com/maps/dir/?api=1&destination=Jacksonville+Beach+FL" target="_blank">Get Directions</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" alt="St. Augustine Beach">
+        <div class="card-body">
+          <h3>St. Augustine Beach</h3>
+          <p>Historic town with dog-friendly stretches; leashed dogs welcomed for walks and morning strolls.</p>
+          <a class="directions-btn" href="https://www.google.com/maps/dir/?api=1&destination=St+Augustine+Beach+FL" target="_blank">Get Directions</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" alt="Amelia Island">
+        <div class="card-body">
+          <h3>Amelia Island</h3>
+          <p>Quiet beaches and dunes — a great spot for long dog walks. Keep dogs leashed where required.</p>
+          <a class="directions-btn" href="https://www.google.com/maps/dir/?api=1&destination=Amelia+Island+FL" target="_blank">Get Directions</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" alt="Fort Clinch State Park">
+        <div class="card-body">
+          <h3>Fort Clinch State Park</h3>
+          <p>Scenic park with beach access and trails where leashed dogs are welcome in many areas.</p>
+          <a class="directions-btn" href="https://www.google.com/maps/dir/?api=1&destination=Fort+Clinch+State+Park+FL" target="_blank">Get Directions</a>
+        </div>
+      </article>
+    </section>
+
+    <p class="note">Bring water, sunscreen for pets with light coats, and make sure to pack waste bags. Always verify local rules before visiting.</p>
+  </main>
+
+  <footer class="site-footer"><div class="container small">© 2025 Florida Dog Beaches Guide</div></footer>
+
+<script src="/assets/js/randomize.min.js"></script>
+<script>
+  // Dog + beach hero images (mix of Unsplash, Pexels, Pixabay)
+  const heroPool = [
+    "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=1600&q=80", // dogs on sand
+    "https://images.pexels.com/photos/4587991/pexels-photo-4587991.jpeg?auto=compress&cs=tinysrgb&w=1600", // dog at beach (Pexels)
+    "https://cdn.pixabay.com/photo/2017/02/20/18/03/beach-2089936_1280.jpg", // beach with dog (Pixabay)
+    "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1600&q=80"  // dog in water
+  ];
+
+  // Card images: all dogs, beaches, or dogs at beach
+  const cardPool = [
+    "https://images.pexels.com/photos/5731865/pexels-photo-5731865.jpeg?auto=compress&cs=tinysrgb&w=800", // happy dog at coast
+    "https://cdn.pixabay.com/photo/2016/03/27/21/16/beach-1283865_1280.jpg", // dog footprints in sand
+    "https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=800&q=80", // dog walking beach
+    "https://images.pexels.com/photos/7210759/pexels-photo-7210759.jpeg?auto=compress&cs=tinysrgb&w=800", // dog running on sand
+    "https://cdn.pixabay.com/photo/2017/03/27/14/56/dog-2184840_1280.jpg", // small dog at beach
+    "https://images.unsplash.com/photo-1583337130417-3346a1a6a2c4?auto=format&fit=crop&w=800&q=80"  // dog at sunset beach
+  ];
+
+  document.addEventListener('DOMContentLoaded', () => {
+    randomizeImages({
+      heroSelector: '#hero',
+      heroPool,
+      cardSelector: '.card-img',
+      cardPool
+    });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Central Florida Dog Beaches | Florida Dog Beaches Guide</title>
+  <meta name="description" content="Central Florida dog beaches like Canova Dog Beach, Cocoa Beach, Smyrna Dunes and Daytona — tips for visiting with dogs." />
+  <meta name="keywords" content="Canova Dog Beach, Cocoa Beach dogs, Smyrna Dunes dog beach, Daytona dog beach" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.min.css">
+  <style>
+    .directions-btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.5rem 1rem;
+      background: #0077cc;
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.2s ease;
+    }
+    .directions-btn:hover {
+      background: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header container">
+    <div class="site-brand">🐾 Central Florida</div>
+    <nav class="site-nav"><a href="index.html">Home</a></nav>
+  </header>
+
+  <div id="hero" class="hero" role="img" aria-label="Central Florida coastline">Central Florida dog beaches</div>
+
+  <main class="container">
+    <h1>Central Florida Dog Beaches</h1>
+    <p class="lead">From the Space Coast to Daytona, Central Florida has parks and shorelines where leashed dogs are welcome. Canova Dog Beach (Melbourne) is one of the best-known dog-designated areas.</p>
+
+    <div class="ads-block"><p>[Google Ads Placeholder]</p></div>
+
+    <section class="grid" aria-label="Central Florida beaches">
+      <article class="card">
+        <img class="card-img" alt="Canova Dog Beach Melbourne">
+        <div class="card-body">
+          <h3>Canova Dog Beach (Melbourne)</h3>
+          <p>Brevard County’s official dog-friendly beach area — great for off-leash where allowed and for beach runs.</p>
+          <a class="directions-btn" href="https://www.google.com/maps/dir/?api=1&destination=Canova+Beach+Park+Melbourne+FL" target="_blank">Get Directions</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" alt="Cocoa Beach">
+        <div class="card-body">
+          <h3>Cocoa Beach</h3>
+          <p>Popular surf town with dog-friendly sections — perfect for a day trip with your pup (observe local leash rules).</p>
+          <a class="directions-btn" href="https://www.google.com/maps/dir/?api=1&destination=Cocoa+Beach+FL" target="_blank">Get Directions</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" alt="Smyrna Dunes Park">
+        <div class="card-body">
+          <h3>Smyrna Dunes Park</h3>
+          <p>Boardwalks and shore access in New Smyrna that make for scenic dog walks.</p>
+          <a class="directions-btn" href="https://www.google.com/maps/dir/?api=1&destination=Smyrna+Dunes+Park+New+Smyrna+FL" target="_blank">Get Directions</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" alt="Daytona Beach">
+        <div class="card-body">
+          <h3>Daytona Beach</h3>
+          <p>Large beaches with some dog-friendly entrances — check local municipal rules before visiting.</p>
+          <a class="directions-btn" href="https://www.google.com/maps/dir/?api=1&destination=Daytona+Beach+FL" target="_blank">Get Directions</a>
+        </div>
+      </article>
+    </section>
+
+    <p class="note">Confirm parking options and any seasonal restrictions before planning your trip.</p>
+  </main>
+
+  <footer class="site-footer"><div class="container small">© 2025 Florida Dog Beaches Guide</div></footer>
+
+ <script src="/assets/js/randomize.min.js"></script>
+<script>
+  // Dog + beach hero images (mix of Unsplash, Pexels, Pixabay)
+  const heroPool = [
+    "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=1600&q=80", // dogs on sand
+    "https://images.pexels.com/photos/4587991/pexels-photo-4587991.jpeg?auto=compress&cs=tinysrgb&w=1600", // dog at beach (Pexels)
+    "https://cdn.pixabay.com/photo/2017/02/20/18/03/beach-2089936_1280.jpg", // beach with dog (Pixabay)
+    "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1600&q=80"  // dog in water
+  ];
+
+  // Card images: all dogs, beaches, or dogs at beach
+  const cardPool = [
+    "https://images.pexels.com/photos/5731865/pexels-photo-5731865.jpeg?auto=compress&cs=tinysrgb&w=800", // happy dog at coast
+    "https://cdn.pixabay.com/photo/2016/03/27/21/16/beach-1283865_1280.jpg", // dog footprints in sand
+    "https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=800&q=80", // dog walking beach
+    "https://images.pexels.com/photos/7210759/pexels-photo-7210759.jpeg?auto=compress&cs=tinysrgb&w=800", // dog running on sand
+    "https://cdn.pixabay.com/photo/2017/03/27/14/56/dog-2184840_1280.jpg", // small dog at beach
+    "https://images.unsplash.com/photo-1583337130417-3346a1a6a2c4?auto=format&fit=crop&w=800&q=80"  // dog at sunset beach
+  ];
+
+  document.addEventListener('DOMContentLoaded', () => {
+    randomizeImages({
+      heroSelector: '#hero',
+      heroPool,
+      cardSelector: '.card-img',
+      cardPool
+    });
+  });
+</script>
+</body>
+</html>

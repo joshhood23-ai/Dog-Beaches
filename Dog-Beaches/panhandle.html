@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Florida Panhandle Dog Beaches | Florida Dog Beaches Guide</title>
+  <meta name="description" content="Panhandle dog-friendly beaches: Pensacola, Panama City, Destin, Navarre — Emerald Coast beaches for dogs and owners." />
+  <meta name="keywords" content="Pensacola dog beach, Panama City dog beach, Destin dog beach, Navarre dog beach" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.min.css">
+</head>
+<body>
+  <header class="site-header container">
+    <div class="site-brand">🐾 Panhandle</div>
+    <nav class="site-nav"><a href="index.html">Home</a></nav>
+  </header>
+
+  <div id="hero" class="hero" role="img" aria-label="Panhandle beaches">Panhandle dog beaches</div>
+
+  <main class="container">
+    <h1>Florida Panhandle Dog Beaches</h1>
+    <p class="lead">The Emerald Coast has stunning white-sand beaches. Some areas have dedicated dog zones — check local park pages before visiting.</p>
+
+    <div class="ads-block"><p>[Google Ads Placeholder]</p></div>
+
+    <section class="grid" aria-label="Panhandle beaches">
+      <article class="card">
+        <img class="card-img" alt="Pensacola Beach">
+        <div class="card-body">
+          <h3>Pensacola Beach</h3>
+          <p>Designated dog-friendly zones on the Gulf Islands National Seashore with wonderful sand and surf.</p>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=30.3400,-87.1236">Get Directions</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" alt="Panama City Beach">
+        <div class="card-body">
+          <h3>Panama City Beach</h3>
+          <p>Some dog areas near Pier Park and wider shore entries — check local signage.</p>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=30.2180,-85.8780">Get Directions</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" alt="Destin">
+        <div class="card-body">
+          <h3>Destin</h3>
+          <p>Emerald Coast spots and quieter shoreline areas ideal for early walks with dogs.</p>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=30.3935,-86.4958">Get Directions</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" alt="Navarre Beach">
+        <div class="card-body">
+          <h3>Navarre Beach</h3>
+          <p>A quieter beach town with pet-friendly walking areas and scenic views.</p>
+          <a class="map-btn" target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=30.3772,-86.8636">Get Directions</a>
+        </div>
+      </article>
+    </section>
+
+    <p class="note">Remember to clean up after your pet and bring fresh water. Local ordinances can change — verify before you go.</p>
+  </main>
+
+  <footer class="site-footer"><div class="container small">© 2025 Florida Dog Beaches Guide</div></footer>
+
+<script src="/assets/js/randomize.min.js"></script>
+<script>
+  // Dog + beach hero images (mix of Unsplash, Pexels, Pixabay)
+  const heroPool = [
+    "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=1600&q=80",
+    "https://images.pexels.com/photos/4587991/pexels-photo-4587991.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "https://cdn.pixabay.com/photo/2017/02/20/18/03/beach-2089936_1280.jpg",
+    "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1600&q=80"
+  ];
+
+  const cardPool = [
+    "https://images.pexels.com/photos/5731865/pexels-photo-5731865.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://cdn.pixabay.com/photo/2016/03/27/21/16/beach-1283865_1280.jpg",
+    "https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=800&q=80",
+    "https://images.pexels.com/photos/7210759/pexels-photo-7210759.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://cdn.pixabay.com/photo/2017/03/27/14/56/dog-2184840_1280.jpg",
+    "https://images.unsplash.com/photo-1583337130417-3346a1a6a2c4?auto=format&fit=crop&w=800&q=80"
+  ];
+
+  document.addEventListener('DOMContentLoaded', () => {
+    randomizeImages({
+      heroSelector: '#hero',
+      heroPool,
+      cardSelector: '.card-img',
+      cardPool
+    });
+  });
+</script>
+
+<style>
+  .map-btn {
+    display:inline-block;
+    margin-top:8px;
+    padding:6px 12px;
+    background:#0073e6;
+    color:#fff;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:600;
+  }
+  .map-btn:hover {
+    background:#005bb5;
+  }
+</style>
+</body>
+</html>
